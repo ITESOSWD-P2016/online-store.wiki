@@ -87,7 +87,7 @@ Deberías entonces ver la pantalla de bienvenida al servidor y ahora estas conec
 
 ![Conexión exitosa](https://d0.awsstatic.com/Getting%20Started/vm/Getting-Started-VM7.png)
 
-**Nota**: La contraseña por default para uso administrativo es: **swdp2016**.
+**Nota**: La contraseña por default para uso administrativo es **swdp2016**.
 
 ## Recursos
 [Cursos de Bash](http://www.genbeta.com/herramientas/nueve-webs-y-canales-de-youtube-para-aprender-a-utilizar-y-programar-scripts-en-bash)
