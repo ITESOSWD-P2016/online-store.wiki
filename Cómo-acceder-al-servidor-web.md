@@ -1,7 +1,7 @@
 # Acceso al servidor
 Se tiene que contar con lo siguiente para acceder al servidor:
 
-* Certificado pem (ver [card Web Server](https://trello.com/c/eAasH3RB/106-i-web-server).
+* Certificado pem (ver [card Web Server](https://trello.com/c/eAasH3RB/106-i-web-server)).
 * Saber la dirección del servidor (54.201.89.242).
 * Saber el username que tienen en Slack.
 
